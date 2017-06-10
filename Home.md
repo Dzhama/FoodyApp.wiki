@@ -21,10 +21,10 @@ Sometime in the future, if user is looking for a place to eat, user can **search
 
 # Game Plan
 
-1. First go through a simple step by step firebase tutorial - get the db going, etc. Fake out the schema above
-2. Go through firebase authentication tutorial (google auth)
+1. First go through a simple step by step firebase tutorial - get the db going, etc. Fake out the schema above 
 3. Hook up [place search](https://developers.google.com/maps/documentation/javascript/places#place_searches) and [place detail](https://developers.google.com/maps/documentation/javascript/places#place_details) (more info on [place photos](https://developers.google.com/places/web-service/photos))
 4. hook up firebase so that when user likes a photo it gets saved
+2. Go through firebase authentication tutorial (google auth)
 5. build a way for user to search for **his** saved places
 
 
